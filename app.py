@@ -13,21 +13,21 @@ st.title("🎯 Guess the Number")
 st.write("I'm thinking of a number between 1 and 10!")
 
 if not st.session_state.won:
-with st.form("guess_form"):
-guess = st.number_input(
-"Enter your guess:",
-min_value=1,
-max_value=10,
-step=1
-)
-submitted = st.form_submit_button("Check")
+ with st.form("guess_form"):
+  guess = st.number_input(
+ "Enter your guess:",
+  min_value=1,
+  max_value=10,
+  step=1
+  )
+  submitted = st.form_submit_button("Check")
 
-if submitted:
+ if submitted:
     st.session_state.attempts += 1
 
-    if guess == st.session_state.number:
-        st.session_state.message = "Correct! You won! 🎉"
-        st.session_state.won = True
+     if guess == st.session_state.number:
+         st.session_state.message = "Correct! You won! 🎉"
+         st.session_state.won = True
     elif guess > st.session_state.number:
         st.session_state.message = "Too high! Try again."
     else:

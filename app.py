@@ -4,10 +4,10 @@ import streamlit as st
 st.set_page_config(page_title="Guess the Number", page_icon="🎯")
 
 if "number" not in st.session_state:
-st.session_state.number = random.randint(1, 10)
-st.session_state.attempts = 0
-st.session_state.message = ""
-st.session_state.won = False
+    st.session_state.number = random.randint(1, 10)
+    st.session_state.attempts = 0
+    st.session_state.message = ""
+    st.session_state.won = False
 
 st.title("🎯 Guess the Number")
 st.write("I'm thinking of a number between 1 and 10!")

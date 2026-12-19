@@ -25,7 +25,7 @@ if not st.session_state.won:
  if submitted:
     st.session_state.attempts += 1
 
-     if guess == st.session_state.number:
+    if guess == st.session_state.number:
          st.session_state.message = "Correct! You won! 🎉"
          st.session_state.won = True
     elif guess > st.session_state.number:

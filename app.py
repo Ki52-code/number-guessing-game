@@ -33,10 +33,10 @@ if submitted:
     else:
         st.session_state.message = "Too low! Try again."
 if st.session_state.message:
-if st.session_state.won:
-st.success(st.session_state.message)
-else:
-st.info(st.session_state.message)
+     if st.session_state.won:
+         st.success(st.session_state.message)
+     else:
+         st.info(st.session_state.message)
 
 st.write("Number of guesses:", st.session_state.attempts)
 

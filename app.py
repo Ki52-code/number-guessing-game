@@ -41,9 +41,9 @@ if st.session_state.message:
 st.write("Number of guesses:", st.session_state.attempts)
 
 if st.session_state.won:
-if st.button("Play Again"):
-st.session_state.number = random.randint(1, 10)
-st.session_state.attempts = 0
-st.session_state.message = ""
-st.session_state.won = False
-st.rerun()
+ if st.button("Play Again"):
+  st.session_state.number = random.randint(1, 10)
+  st.session_state.attempts = 0
+  st.session_state.message = ""
+  st.session_state.won = False
+  st.rerun()

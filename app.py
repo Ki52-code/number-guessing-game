@@ -1,7 +1,7 @@
 import random
 import streamlit as st
 
-    st.set_page_config(page_title="Guess the Number", page_icon="🎯")
+st.set_page_config(page_title="Guess the Number", page_icon="🎯")
 
 if "number" not in st.session_state:
 st.session_state.number = random.randint(1, 10)
